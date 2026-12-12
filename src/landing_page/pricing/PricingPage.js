@@ -1,8 +1,7 @@
 import React from 'react'
 import Brokerage from './Brokerage';
-import Hero from './Hero';
-import Navbar from '../Navbar';
-import Footer from '../Footer';
+import Hero from '../home/Hero';
+import OpenAccount from '../OpenAccount';
 
 
 function PricingPage() {
@@ -10,8 +9,7 @@ function PricingPage() {
         <>
         <Brokerage />
         <Hero />
-        <Navbar />
-        <Footer />
+        <OpenAccount />
         </>
      );
 }
