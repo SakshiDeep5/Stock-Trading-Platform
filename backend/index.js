@@ -11,5 +11,5 @@ const app = express();
 app.listen(PORT, ()=>{
     console.log("App started!");
     mongoose.connect(url);
-        console.log("DB connected!");
+    console.log("DB connected!");
 });
