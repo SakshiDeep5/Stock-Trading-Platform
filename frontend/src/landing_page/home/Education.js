@@ -5,7 +5,7 @@ function Education() {
         <div className='container mt-5'>
             <div className='row'>
                 <div className='col-6'>
-                    <img src='Media/images/education.svg' style={{width:"70%"}}/>
+                    <img src='Media/images/education.svg' alt="" style={{width:"70%"}}/>
                 </div>
 
                 <div className='col-6'>
